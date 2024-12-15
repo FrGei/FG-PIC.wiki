@@ -10,7 +10,8 @@ Welcome to the FG-PIC wiki!
 ## Verwendete Darstellungsmittel
 OLED 128x23
 > wird für 2x Tastentyp verwendet   
-Aufgeteilt in 63x23 2x23 63x23
+Aufgeteilt in 63x23 2x23 63x23 
+die 2x23 ist eine Begrenzungslinie
 
 OLED 126x64
 > wird für einen Umschalttyp verwendet
